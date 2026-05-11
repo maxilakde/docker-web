@@ -1,0 +1,79 @@
+<html>
+    <title>Galeria</title>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Galería de Imágenes</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .galeria-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1000px;
+            margin-top: 20px;
+        }
+
+        .foto {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .foto:hover {
+            transform: scale(1.05);
+        }
+
+        .foto img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .pie-de-foto {
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            color: #555;
+        }
+    </style>
+    </head>
+    <body>
+
+        <h1>Mi Galería Personal</h1>
+
+        <div class="galeria-container">
+            <div class="foto">
+                <img src="https://picsum.photos/id/10/800/600" alt="Paisaje de montaña">
+                <div class="pie-de-foto">Naturaleza</div>
+            </div>
+
+            <div class="foto">
+                <img src="https://picsum.photos/id/20/800/600" alt="Escritorio de trabajo">
+                <div class="pie-de-foto">Espacio Creativo</div>
+            </div>
+
+            <div class="foto">
+                <img src="https://picsum.photos/id/28/800/600" alt="Bosque otoñal">
+                <div class="pie-de-foto">Aventura</div>
+            </div>
+        </div>
+
+    </body>
+</html>
